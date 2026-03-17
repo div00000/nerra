@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Nerra",
+    "slug": "nerra",
+    "scheme": "nerra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0E1B2A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.nerra.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.nerra.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
